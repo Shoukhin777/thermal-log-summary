@@ -4,7 +4,7 @@ Created and owned by Shoukhin.
 
 Summarize timestamped temperature samples and time above a configurable threshold without exposing machine names.
 
-## Usage (Python 3.9+)
+## Usage (Python 3.10+)
 
 ```sh
 printf '[{"time":0,"celsius":75},{"time":10,"celsius":80}]' > samples.json
